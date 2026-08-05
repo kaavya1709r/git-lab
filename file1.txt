@@ -1,3 +1,7 @@
 Hello Git 
 Welcome to Git Lab 
+<<<<<<< HEAD
 Master Branch Line 
+=======
+Feature Branch Line 
+>>>>>>> feature-x
